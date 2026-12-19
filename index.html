@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Shaun George, B.Tech CSE student and full-stack developer.">
+  <title>Shaun George | Portfolio</title>
+
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Your own CSS (no Bootstrap needed for this page) -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar">
+    <div class="wrapper">
+      <a class="brand" href="#hero">Shaun George</a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero" class="hero">
+    <div class="wrapper">
+      <!-- Replace this circle with your photo: <img class="avatar" src="images/me.jpg" alt="Shaun George"> -->
+      <div class="avatar">SG</div>
+
+      <div class="hero-text">
+        <h1>Shaun George</h1>
+        <p>B.Tech CSE Student | Full Stack Developer</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="section">
+    <div class="wrapper">
+      <h2>About</h2>
+      <p>
+        Hi, I'm Shaun, a third-year B.Tech Computer Science student at
+        Sathyabama Institute of Science and Technology, Chennai. I enjoy building
+        full-stack web applications and solving problems with data structures
+        and algorithms in C++.
+      </p>
+      <p>
+        I've built projects like a Spotify clone with a Node.js and Express
+        backend, and I'm now working on larger full-stack projects. I'm also
+        interested in bringing ML and AI into the things I build.
+      </p>
+      <p>
+        I'm looking for internship and SDE opportunities at product companies
+        and startups. Feel free to reach out.
+      </p>
+      <ul class="facts">
+        <li>Education: B.Tech CSE, Sathyabama (2024-2028)</li>
+        <li>Focus: Full-stack development, DSA</li>
+        <li>Open to: Internships and SDE roles</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills" class="section">
+    <div class="wrapper">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <ul class="chips">
+            <li>C++</li>
+            <li>Python</li>
+            <li>JavaScript</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Web</h3>
+          <ul class="chips">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Node.js</li>
+            <li>Express.js</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Database and tools</h3>
+          <ul class="chips">
+            <li>MongoDB</li>
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>Vercel</li>
+            <li>Arduino</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Currently learning</h3>
+          <ul class="chips">
+            <li>React</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects" class="section">
+    <div class="wrapper">
+      <h2>Projects</h2>
+      <div class="project-grid">
+
+        <!-- Card 1: copy this block to add more projects -->
+        <article class="card">
+          <h3>Spotify Clone</h3>
+          <p>A music player with album browsing, playback controls and a working seekbar, backed by a Node.js and Express server.</p>
+          <ul class="chips">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Node.js</li>
+            <li>Express</li>
+          </ul>
+          <div class="card-links">
+            <a href="#">Live Demo</a>
+            <a href="#">GitHub</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <h3>Amazon Clone</h3>
+          <p>A shopping page built to practise JavaScript, page layout and working with product data.</p>
+          <ul class="chips">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+          <div class="card-links">
+            <a href="#">Live Demo</a>
+            <a href="#">GitHub</a>
+          </div>
+        </article>
+
+        <!-- Card 3: edit this to match what you have actually built -->
+        <article class="card">
+          <h3>Placement Prep Tracker</h3>
+          <p>Logs DSA problems with a revision queue and tracks internship applications on a kanban board.</p>
+          <ul class="chips">
+            <li>MongoDB</li>
+            <li>Express</li>
+            <li>React</li>
+            <li>Node.js</li>
+          </ul>
+          <div class="card-links">
+            <a href="#">Live Demo</a>
+            <a href="#">GitHub</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section">
+    <div class="wrapper">
+      <h2>Contact</h2>
+      <p>I am looking for internships and SDE roles. Email is the quickest way to reach me.</p>
+      <div class="hero-buttons">
+        <a href="mailto:your.email@example.com" class="btn btn-primary">Email me</a>
+        <a href="#" class="btn btn-outline">LinkedIn</a>
+        <a href="https://github.com/ShaunGeorge188" class="btn btn-outline">GitHub</a>
+        <a href="resume.pdf" class="btn btn-outline" download>Download resume</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <p>&copy; 2026 Shaun George</p>
+  </footer>
+
+</body>
+
+</html>
